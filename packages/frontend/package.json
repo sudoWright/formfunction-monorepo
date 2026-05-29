@@ -71,7 +71,7 @@
     "add": "^2.0.6",
     "antd": "^4.18.2",
     "assert": "^2.0.0",
-    "axios": "^0.24.0",
+    "axios": "^0.32.0",
     "babel-plugin-relay": "^13.2.0",
     "bignumber.js": "^9.0.2",
     "bn.js": "^5.2.0",
