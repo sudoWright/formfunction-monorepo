@@ -81,7 +81,7 @@
     "emoji-picker-react": "^4.3.0",
     "firebase": "^9.6.0",
     "flexbox-react": "^4.4.0",
-    "form-data": "^4.0.0",
+    "form-data": "^4.0.6",
     "formfn-shared": "1.0.0",
     "graphql": "15.3.0",
     "hls.js": "^1.1.3",
