@@ -61,7 +61,7 @@
     "@solana/spl-token": "^0.3.7",
     "@solana/web3.js": "^1.73.0",
     "arbundles": "^0.6.11",
-    "axios": "^0.24.0",
+    "axios": "^0.33.0",
     "bignumber.js": "^9.0.2",
     "bs58": "^5.0.0",
     "cookie-parser": "^1.4.5",
