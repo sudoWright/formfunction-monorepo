@@ -87,7 +87,7 @@
     "lru-cache": "^7.16.1",
     "mixpanel": "^0.16.0",
     "mkdirp": "^1.0.4",
-    "nanoid": "^3.1.30",
+    "nanoid": "^3.3.17",
     "node-fetch": "2.6.6",
     "nullthrows": "^1.1.1",
     "p-limit": "3.0.0",
